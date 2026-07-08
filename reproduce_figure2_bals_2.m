@@ -6,7 +6,7 @@ if nargin < 1 || isempty(outputDir)
     outputDir = pwd;
 end
 if nargin < 2 || isempty(mcRuns)
-    mcRuns = 20;
+    mcRuns = 1;
 end
 if nargin < 3 || isempty(snrDb)
     snrDb = 0:5:30;
